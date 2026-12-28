@@ -64,7 +64,7 @@ jobs:
       # The README's coverage badge. The token is optional: Codecov takes tokenless uploads
       # from public repos, so an empty secret is fine.
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           files: coverage.xml
           flags: unit
@@ -108,7 +108,7 @@ jobs:
       - name: Coverage summary
         run: coverage report --format=markdown >> "$GITHUB_STEP_SUMMARY"
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           files: coverage.xml
           flags: browser
